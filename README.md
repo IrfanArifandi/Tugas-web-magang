@@ -2,7 +2,7 @@
 
 Aplikasi web berbasis **HTML5**, **Tailwind CSS**, dan **JavaScript** untuk menyajikan informasi data kelurahan dan kecamatan secara publik sekaligus memudahkan pengelolaan data wilayah serta akun admin melalui *dashboard*.
 
-> **Link Demo:** *(Belum tersedia / tambahkan tautan deploy jika sudah ada)*
+> **Link Demo:** https://tugas-web-magang-one.vercel.app/
 
 ---
 
